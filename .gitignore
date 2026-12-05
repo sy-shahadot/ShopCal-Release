@@ -1,0 +1,4 @@
+# APKs stay out of this public repo. Add them to GitHub Releases by hand.
+*.apk
+*.aab
+release-files/
