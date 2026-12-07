@@ -3,16 +3,28 @@
 Daily tea-stall bill calculator for Android. Tap items as you order — tea, coffee, cigarettes, snacks —
 and see the total in Taka (৳) at once. Add custom items or just an amount, then Clear when the bill is paid.
 
-**Latest version:** v1.3.1 · **Android:** 8.0 or newer · No ads, no tracking, no internet permission.
+**Latest version:** v1.6.2 · **Android:** 8.0 or newer · No ads, no tracking.
 
-- বাংলা and English (one-tap switch, Bangla digits)
+Two modes, one app:
+
+**🧾 Quick Bill** — the tea-stall calculator
 - Tap an item's icon or name = +1, hold = back to 0; type any quantity or price
 - 30 built-in tea-stall icons (cha, singara, piyaju, jilapi, paan …) for your own items
-- The bill is saved automatically — close the app or restart the phone, it's still there. Only Clear resets it.
-- **Finish** saves the day's bill to **History** (with date, shop and note) and starts a new one
-- History & analytics: week / month / year / all, a chart with every day's spend, top items, spending by shop and by member
-- **Share with your group:** send your bills as a file (WhatsApp etc.); others import it and everything is added up — nothing is ever doubled
-- Backup & restore to a new phone with one file
+- The bill is saved automatically; **Finish** saves it to **History** with date, shop and note
+- History & analytics: week / month / year / all, every day's spend, top items, spending by shop and member
+
+**👛 Wallet** — income & expenses
+- Add an expense or income in seconds: big number pad, category icons, paid with Cash / bKash / Nagad / Bank / Card
+- Monthly balance, savings rate and an optional budget
+- Analytics: income vs expense chart, where the money went (by category)
+- Finished Quick Bill bills are counted as "Tea & snacks" automatically — no double typing
+
+**Everywhere**
+- বাংলা and English (one-tap switch, Bangla digits)
+- Optional account (email or Google): automatic online backup, use it on any phone
+- **Teams:** share bills with friends using a secret code — live or manual, all shops or chosen shops
+- Profile with name and 32 fun avatars
+- Backup & restore with one file
 
 ## Download
 Get the APK from **[Releases](../../releases/latest)**.
@@ -20,7 +32,7 @@ Get the APK from **[Releases](../../releases/latest)**.
 ## Install
 1. Download the APK on your phone.
 2. Open it and allow "Install unknown apps" if Android asks.
-3. To update, install the newer APK over the old one. Your bill, history, items and prices stay.
+3. To update, install the newer APK over the old one. Your bills, history, wallet, items and prices stay.
 
 Tested on a vivo phone (OriginOS, Android 17).
 
