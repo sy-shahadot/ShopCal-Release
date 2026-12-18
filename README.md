@@ -3,7 +3,7 @@
 Daily tea-stall bill calculator for Android. Tap items as you order — tea, coffee, cigarettes, snacks —
 and see the total in Taka (৳) at once. Add custom items or just an amount, then Clear when the bill is paid.
 
-**Latest version:** v1.7.0 · **Android:** 8.0 or newer · No ads, no tracking.
+**Latest version:** v1.7.1 · **Android:** 8.0 or newer · No ads, no tracking.
 
 Two modes, one app:
 
@@ -26,7 +26,7 @@ Two modes, one app:
 - **Teams:** share bills with friends using a secret code — live or manual, all shops or chosen shops
 - Profile with name and 32 fun avatars
 - Backup & restore with one file
-- Updates itself: tells you when a new version is out and installs it in one tap
+- Updates itself: shows an "Update" button when a new version is out and installs it in one tap
 
 ## Download
 Get the APK from **[Releases](../../releases/latest)**.
